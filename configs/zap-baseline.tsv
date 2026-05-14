@@ -1,0 +1,5 @@
+# OWASP ZAP baseline configuration.
+# Format: rule_id<TAB>WARN|IGNORE|FAIL<TAB>comment
+10020	WARN	Missing anti-clickjacking header
+10021	WARN	Missing X-Content-Type-Options header
+10035	WARN	Strict-Transport-Security not expected on local HTTP demo app

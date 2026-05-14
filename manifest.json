@@ -1,0 +1,14 @@
+{
+  "template_id": "owasp_zap_template",
+  "category": "network_security",
+  "task_type": "zap_baseline_scan",
+  "clean_base": true,
+  "template_variables": {
+    "PROJECT_NAME": "owasp_zap_template",
+    "REPORT_DIR": "reports"
+  },
+  "required_commands": [
+    "make validate"
+  ],
+  "variant_guidance": "Fork this clean base repository to create scenario-specific benchmark variants."
+}
